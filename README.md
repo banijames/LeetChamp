@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3731-find-missing-elements](https://github.com/banijames/LeetChamp/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/banijames/LeetChamp/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3925-concatenate-array-with-reverse](https://github.com/banijames/LeetChamp/tree/master/3925-concatenate-array-with-reverse) |
+| [4103-remove-elements-by-type-and-color](https://github.com/banijames/LeetChamp/tree/master/4103-remove-elements-by-type-and-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -268,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1441-build-an-array-with-stack-operations](https://github.com/banijames/LeetChamp/tree/master/1441-build-an-array-with-stack-operations) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/banijames/LeetChamp/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/banijames/LeetChamp/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [4103-remove-elements-by-type-and-color](https://github.com/banijames/LeetChamp/tree/master/4103-remove-elements-by-type-and-color) |
 ## Sorting
 |  |
 | ------- |
