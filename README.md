@@ -168,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/banijames/LeetChamp/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/banijames/LeetChamp/tree/master/0151-reverse-words-in-a-string) |
 | [0179-largest-number](https://github.com/banijames/LeetChamp/tree/master/0179-largest-number) |
+| [0208-implement-trie-prefix-tree](https://github.com/banijames/LeetChamp/tree/master/0208-implement-trie-prefix-tree) |
 | [0224-basic-calculator](https://github.com/banijames/LeetChamp/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/banijames/LeetChamp/tree/master/0227-basic-calculator-ii) |
 | [0344-reverse-string](https://github.com/banijames/LeetChamp/tree/master/0344-reverse-string) |
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/banijames/LeetChamp/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/banijames/LeetChamp/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/banijames/LeetChamp/tree/master/0202-happy-number) |
+| [0208-implement-trie-prefix-tree](https://github.com/banijames/LeetChamp/tree/master/0208-implement-trie-prefix-tree) |
 | [0268-missing-number](https://github.com/banijames/LeetChamp/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/banijames/LeetChamp/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/banijames/LeetChamp/tree/master/0424-longest-repeating-character-replacement) |
@@ -409,6 +411,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/banijames/LeetChamp/tree/master/0146-lru-cache) |
+| [0208-implement-trie-prefix-tree](https://github.com/banijames/LeetChamp/tree/master/0208-implement-trie-prefix-tree) |
 | [0232-implement-queue-using-stacks](https://github.com/banijames/LeetChamp/tree/master/0232-implement-queue-using-stacks) |
 | [0622-design-circular-queue](https://github.com/banijames/LeetChamp/tree/master/0622-design-circular-queue) |
 ## Doubly-Linked List
@@ -720,4 +723,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/banijames/LeetChamp/tree/master/0215-kth-largest-element-in-an-array) |
+## Trie
+|  |
+| ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/banijames/LeetChamp/tree/master/0208-implement-trie-prefix-tree) |
 <!---LeetCode Topics End-->
