@@ -749,4 +749,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/banijames/LeetChamp/tree/master/0014-longest-common-prefix) |
 | [0208-implement-trie-prefix-tree](https://github.com/banijames/LeetChamp/tree/master/0208-implement-trie-prefix-tree) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/banijames/LeetChamp/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
